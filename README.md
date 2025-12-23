@@ -19,18 +19,12 @@ A fully functional, rule-abiding Chess game built entirely in Java using the Swi
     * Verify installation by typing `java -version` in your terminal.
 
 ### Installation & Running
-1.  **Clone the repository** (or download the source code):
-    ```bash
-    git clone [https://github.com/your-username/java-swing-chess.git](https://github.com/your-username/java-swing-chess.git)
-    cd java-swing-chess
-    ```
-
-2.  **Compile the code**:
+1.  **Compile the code**:
     ```bash
     javac ChessGame.java
     ```
 
-3.  **Run the game**:
+2.  **Run the game**:
     ```bash
     java ChessGame
     ```
